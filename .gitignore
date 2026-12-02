@@ -16,6 +16,7 @@ Listings/
 *.uvguix.*
 *.uvoptx
 *.scvd
+DebugConfig/
 JLinkLog.txt
 
 # 系统文件
